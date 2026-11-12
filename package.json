@@ -1,0 +1,20 @@
+{
+  "name": "pele-cli",
+  "version": "0.1.0",
+  "description": "CLI que renderiza diagramas Mermaid em SVG ou PNG com a lib pele",
+  "type": "module",
+  "bin": {
+    "pele": "bin/pele.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "pele": "^1.13.0"
+  }
+}
